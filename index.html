@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Do an</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="mt-5 container">
+        <nav class="navbar navbar-expand-lg border-bottom">
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+            <div><img src="./Images/Logo.png" alt=""></div>
+            </a>
+            <!-- Nút menu cho mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                <a class="nav-link  " href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link " href="#">About</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link " href="#">Services</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link " href="#">Price </a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link " href="#">Contact</a>
+                </li>
+              </ul>
+              <!-- Nút Login và Sign-up -->
+              <div class="d-flex gap-2">
+                <button id="loginBtn" class="loginRegister" >Login</button>
+                <button id="registerBtn" class="loginRegister" >Register</button>
+              </div>
+            </div>
+        </nav>
+    </div>
+    <!--Thanh tìm kiếm-->
+    <div class="mt-5 pt-5"></div>
+    <div class="mt-5 container">
+        <div class="row">
+            <div class="col-3"></div>
+            <div class="col-6">
+                <div class="input-group">
+                  <input type="text" id="searchInput" class="form-control" placeholder="Search your product">
+                  <button id="searchBtn" class="btn btn-outline-danger" type="button"><i class="bi bi-search me-2"></i>Search Now</button>
+                </div>
+                <div id="searchResults" class="search-results"></div>
+
+            </div>
+            <div class="col-3"></div>
+        </div>
+    </div>
+    <!--Chữ Products -->
+    <div class=" mt-5 container">
+         <div class="row">
+             <div class="col-5"></div>
+             <div class="col-2" style="font-weight: bold; font-size: 64px; " >Products</div>
+             <div class="col-5"></div>
+         </div>
+    </div>
+    <!--Tìm loại đồ-->
+    <div class="mt-3 container">
+        <div class="row" style="display: flex;">
+            <div class="col-2"></div>
+            <div class="col-8">
+                <ul class="nav justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">All</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="#">Chain</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Table</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link " href="#">Bed</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link " href="#">Closet</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link " href="#">Sofa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " aria-disabled="true">Cabinet</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-2"></div>
+        </div>
+    </div>
+<!-- 1. Sản phẩm -->
+
+<div class="mt-5 container">
+  <div class="row gy-4">
+    <!-- Card 1 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card border-0 shadow-sm overflow-hidden product-card">
+        <div class="img-box">
+          <img src="./Images/Stool.png" class="card-img-top" alt="Stool">
+        </div>
+        <div class="card-body bg-white">
+          <h5 class="card-title fw-bold">Stool</h5>
+          <div class="d-flex justify-content-between align-items-center">
+            <span>$200</span>
+            <i class="bi bi-arrow-right text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card border-0 shadow-sm overflow-hidden product-card">
+        <div class="img-box">
+          <img src="./Images/Tea table.png" class="card-img-top" alt="Tea Table">
+        </div>
+        <div class="card-body bg-white">
+          <h5 class="card-title fw-bold">Tea Table</h5>
+          <div class="d-flex justify-content-between align-items-center">
+            <span>$150</span>
+            <i class="bi bi-arrow-right text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card border-0 shadow-sm overflow-hidden product-card">
+        <div class="img-box">
+          <img src="./Images/Sofa white.png" class="card-img-top" alt="Sofa Light">
+        </div>
+        <div class="card-body bg-white">
+          <h5 class="card-title fw-bold">Sofa Light</h5>
+          <div class="d-flex justify-content-between align-items-center">
+            <span>$300</span>
+            <i class="bi bi-arrow-right text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card border-0 shadow-sm overflow-hidden product-card">
+        <div class="img-box">
+          <img src="./Images/Sofa black.png" class="card-img-top" alt="Sofa Dark">
+        </div>
+        <div class="card-body bg-white">
+          <h5 class="card-title fw-bold">Sofa Dark</h5>
+          <div class="d-flex justify-content-between align-items-center">
+            <span>$400</span>
+            <i class="bi bi-arrow-right text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. Sản phẩm -->
+<div class="mt-5 container">
+  <div class="row gy-4">
+    <!-- Card 1 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card border-0 shadow-sm overflow-hidden product-card">
+        <div class="img-box">
+          <img src="./Images/Table lamp.png" class="card-img-top" alt="Table Lamp">
+        </div>
+        <div class="card-body bg-white">
+          <h5 class="card-title fw-bold">Table Lamp</h5>
+          <div class="d-flex justify-content-between align-items-center">
+            <span>$50</span>
+            <i class="bi bi-arrow-right text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card border-0 shadow-sm overflow-hidden product-card">
+        <div class="img-box">
+          <img src="./Images/Chair.png" class="card-img-top" alt="Chair">
+        </div>
+        <div class="card-body bg-white">
+          <h5 class="card-title fw-bold">Chair</h5>
+          <div class="d-flex justify-content-between align-items-center">
+            <span>$200</span>
+            <i class="bi bi-arrow-right text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card border-0 shadow-sm overflow-hidden product-card">
+        <div class="img-box">
+          <img src="./Images/Bedside table.png" class="card-img-top" alt="Bedside Table">
+        </div>
+        <div class="card-body bg-white">
+          <h5 class="card-title fw-bold">Bedside Table</h5>
+          <div class="d-flex justify-content-between align-items-center">
+            <span>$100</span>
+            <i class="bi bi-arrow-right text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card border-0 shadow-sm overflow-hidden product-card">
+        <div class="img-box">
+          <img src="./Images/Chair 2.png" class="card-img-top" alt="Light Chair">
+        </div>
+        <div class="card-body bg-white">
+          <h5 class="card-title fw-bold">Light Chair</h5>
+          <div class="d-flex justify-content-between align-items-center">
+            <span>$500</span>
+            <i class="bi bi-arrow-right text-warning"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--Chữ Tour Packages -->
+<div class="mt-5 pt-5">
+  <div style="font-weight: bold; text-transform: uppercase;color: #E61C5D;">Tour Packages</div>
+</div>
+<!--Chữ The amazing places around the world-->
+<div class="row" >
+    <div class="col-5" style="font-size: 48px; font-weight: bold;">The amazing places around the world</div>
+  <div class="col-3"></div>
+</div>
+<!--Các Card Địa danh 1-->
+<div class="mt-5">
+  <div class="row mt-5">
+    <!--Card 1-->
+    <div class="col-3">
+      <div class="card custom-card h-100">
+        <img src="./Images/Image song.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Fall in love among the winding streets and snow-covered</h5>
+          <p class="card-text">Prague, Czechia</p>
+          <span class="btn btn-success text-warning">
+            <i class="bi bi-star-fill text-warning"></i> 4.9
+          </span>
+          <div class="mt-3 d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold" style="font-size: 24px;">$200</span>
+            <span>10 days tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Card 2-->
+    <div class="col-3">
+      <div class="card custom-card h-100">
+        <img src="./Images/Image nha.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">History is not about the past but a map of the past</h5>
+          <p class="card-text">Beijing, China</p>
+          <span class="btn btn-success text-warning">
+            <i class="bi bi-star-fill text-warning"></i> 4.9
+          </span>
+          <div class="mt-3 d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold" style="font-size: 24px;">$450</span>
+            <span>5 days tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Card 3-->
+    <div class="col-3">
+      <div class="card custom-card h-100">
+        <img src="./Images/Image Cungdien.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">The unique character as a symbol of taste and ostentation</h5>
+          <p class="card-text">Istanbul, Turkey</p>
+          <span class="btn btn-success text-warning">
+            <i class="bi bi-star-fill text-warning"></i> 4.9
+          </span>
+          <div class="mt-3 d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold" style="font-size: 24px;">$150</span>
+            <span>7 days tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Card 4-->
+    <div class="col-3">
+      <div class="card custom-card h-100">
+        <img src="./Images/Image thap.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">You don't want to pitch a tent and live inside the Louvre</h5>
+          <p class="card-text">Paris, France</p>
+          <span class="btn btn-success text-warning">
+            <i class="bi bi-star-fill text-warning"></i> 4.9
+          </span>
+          <div class="mt-3 d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold" style="font-size: 24px;">$100</span>
+            <span>10 days tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!--Chữ.....-->
+<div class="mt-5 pt-5 container">
+  <div class="row">
+    <div class="col-5"></div>
+    <div class="col-3" style="text-align: center; font-weight: bold; text-transform: uppercase;color: #E61C5D;">
+      Testimonial</div>
+    <div class="col-4"></div> 
+  </div>
+  <div class="row">
+    <div class="col-3"></div>
+    <div class="col-7" style="text-align: center; font-weight: bold; text-transform: uppercase; font-size:48px ;">
+      Satisfied travellers around <br> the world
+    </div>
+    <div class="col-2"></div> 
+  </div>
+</div>
+<!-- Testimonials Slider -->
+<div class="container my-5">
+  <div class="position-relative">
+    <!-- Left Arrow -->
+    <div class="arrow-btn left" id="prevBtn">
+      <i class="bi bi-chevron-left"></i>
+    </div>
+
+    <!-- Slide wrapper -->
+    <div class="slider-wrapper overflow-hidden">
+      <div class="slider d-flex transition">
+        <!-- Card 1 -->
+        <div class="testimonial-card text-center p-4 mx-2">
+          <div class="quote-icon"><i class="bi bi-quote text-danger fs-3"></i></div>
+          <img src="./Images/Nubeo.png" class="rounded-circle mb-3" width="90" height="90" alt="">
+          <h5 class="fw-bold mb-1">Eleanor Pena</h5>
+          <p class="text-secondary mb-1">UI/UX Designer</p>
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="text-muted small">
+            Customer testimonials are more effective than paid marketing copy as they take the spotlight away from the seller.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="testimonial-card text-center p-4 mx-2">
+          <div class="quote-icon"><i class="bi bi-quote text-danger fs-3"></i></div>
+          <img src="./Images/Ong.png" class="rounded-circle mb-3" width="90" height="90" alt="">
+          <h5 class="fw-bold mb-1">Theresa Webb</h5>
+          <p class="text-secondary mb-1">Vlogger</p>
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="text-muted small">
+            In promotion and advertising, a testimonial or show consists of a person's written statement extolling a product.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="testimonial-card text-center p-4 mx-2">
+          <div class="quote-icon"><i class="bi bi-quote text-danger fs-3"></i></div>
+          <img src="./Images/Nu.png" class="rounded-circle mb-3" width="90" height="90" alt="">
+          <h5 class="fw-bold mb-1">Annette Black</h5>
+          <p class="text-secondary mb-1">Doctor</p>
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="text-muted small">
+            Testimonials work because they aren't strong sales pitches; they come across in an unbiased voice.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- Right Arrow -->
+    <div class="arrow-btn right" id="nextBtn">
+      <i class="bi bi-chevron-right"></i>
+    </div>
+  </div>
+</div>
+
+<!--Chữ.....-->
+<div class="container text-center mt-5">
+  <div class="row">
+    <div class="col-1"></div>
+    <div class="col-10" style="font-weight: bold; text-transform: uppercase; font-size: 48px;">
+      We can do anything we want to <br> if we stick to it long enough.
+    </div>
+    <div class="col-1"></div>
+  </div>
+
+  <div class="row mt-3">
+    <div class="col-3"></div>
+    <div class="col-6">
+      <p>Do what you can, with what you have, where you are.</p>
+    </div>
+    <div class="col-3"></div>
+  </div>
+
+  <div class="row mt-3">
+    <div class="col-5"></div>
+    <div class="col-3">
+      <a class="btn d-flex justify-content-center align-items-center"
+        style="width: 150px; height: 50px; background-color:#E91E63; border-radius:50px; color: white; text-decoration: none;"
+        href="#">
+        See all tours
+      </a>
+    </div>
+    <div class="col-4"></div>
+  </div>
+</div>
+<!--Các Card Địa danh 2-->
+<div class="mt-5 container">
+  <div class="row mt-5">
+    <!--Card 1-->
+    <div class="col-3">
+      <div class="card custom-card h-100">
+        <img src="./Images/Image.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Porto, Portugal</h5>
+          <div class="mt-3 d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold" style="font-size: 24px;">$200</span>
+            <span>10 days tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Card 2-->
+    <div class="col-3">
+      <div class="card custom-card h-100">
+        <img src="./Images/Image (1).png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Paris, Fance</h5>
+          <div class="mt-3 d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold" style="font-size: 24px;">$450</span>
+            <span>5 days tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Card 3-->
+    <div class="col-3">
+      <div class="card custom-card h-100">
+        <img src="./Images/Image (2).png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Paris, Fance</h5>
+          <div class="mt-3 d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold" style="font-size: 24px;">$150</span>
+            <span>7 days tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--Card 4-->
+    <div class="col-3">
+      <div class="card custom-card h-100">
+        <img src="./Images/Image (3).png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Amsterdam, Netherland</h5>
+          <div class="mt-3 d-flex justify-content-between align-items-center">
+            <span class="text-danger fw-bold" style="font-size: 24px;">$100</span>
+            <span>10 days tour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer -->
+<div class="container mt-5 pt-5 pb-5 footer">
+  <div class="row">
+    <!-- Cột 1 -->
+    <div class="col-md-3">
+      <h5 class="fw-bold" style="color:#0D1B2A;"><img src="./Images/Logo.png" alt=""></h5>
+      <p>4517 Washington Ave.<br>Manchester, Kentucky 39495</p>
+      <div class="social-icons">
+        <a href="#/"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <!-- Cột 2 -->
+    <div class="col-md-2">
+      <h6 class="fw-bold">About</h6>
+      <ul class="list-unstyled">
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">News</a></li>
+        <li><a href="#">Plans</a></li>
+      </ul>
+    </div>
+    <!-- Cột 3 -->
+    <div class="col-md-2">
+      <h6 class="fw-bold">Company</h6>
+      <ul class="list-unstyled">
+        <li><a href="#">Why Tripy</a></li>
+        <li><a href="#">Partner with us</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+    <!-- Cột 4 -->
+    <div class="col-md-2">
+      <h6 class="fw-bold">Support</h6>
+      <ul class="list-unstyled">
+        <li><a href="#">Account</a></li>
+        <li><a href="#">Support center</a></li>
+        <li><a href="#">Feedback</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <!-- Cột 5 -->
+    <div class="col-md-3">
+      <h6 class="fw-bold">Newsletter</h6>
+      <p>Subscribe our newsletter and get exciting offers</p>
+      <div class="newsletter">
+        <input id="inputemail" type="email" placeholder="Enter your email address">
+        <button id="btnemail"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
